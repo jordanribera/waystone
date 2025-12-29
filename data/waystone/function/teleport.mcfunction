@@ -1,0 +1,1 @@
+$teleport @s $(X) $(Y) $(Z)

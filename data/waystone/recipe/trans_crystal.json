@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "input": "minecraft:compass",
+  "material": "minecraft:amethyst_shard",
+  "result": {
+    "count": 1,
+    "id": "minecraft:amethyst_shard",
+    "components": {
+      "item_name": "Transmuted Waystone",
+      "item_model": "minecraft:echo_shard",
+      "enchantments": {
+        "waystone:waybound": 1
+      },
+      "consumable": {
+        "animation": "drink",
+        "consume_seconds": 42
+      },
+      "food": {
+        "nutrition": 0,
+        "saturation": 0,
+        "can_always_eat": true
+      },
+      "use_cooldown": {
+        "seconds": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "using_stone": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "components": {
+            "minecraft:item_name": "Transmuted Waystone"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "waystone:use_stone"
+  }
+}
